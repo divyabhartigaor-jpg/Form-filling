@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Form Registration</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        color: #333;
+    }
+
+    header {
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        color: #fff;
+        padding: 25px;
+        text-align: center;
+        font-size: 1.8rem;
+        letter-spacing: 1px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    }
+
+    section {
+        width: 80%;
+        max-width: 800px;
+        margin: 40px auto;
+        padding: 30px;
+        border-radius: 15px;
+        background: rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(12px);
+        box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+        text-align: center;
+        color: #fff;
+        animation: fadeIn 1s ease-in-out;
+    }
+
+    section h2 {
+        margin-bottom: 15px;
+        font-size: 2rem;
+    }
+
+    section p {
+        font-size: 1.1rem;
+        line-height: 1.6;
+    }
+
+    .buttonGroup {
+        display: flex;
+        justify-content: center;
+        gap: 2rem;
+        margin-top: 20px;
+        flex-wrap: wrap;
+    }
+
+    .buttonGroup a {
+        text-decoration: none;
+    }
+
+    .buttonGroup button {
+        font-size: 1rem;
+        padding: 12px 25px;
+        border-radius: 30px;
+        border: none;
+        background: linear-gradient(135deg, #ff7eb3, #ff758c);
+        color: white;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    }
+
+    .buttonGroup button:hover {
+        transform: translateY(-5px) scale(1.05);
+        background: linear-gradient(135deg, #43e97b, #38f9d7);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    }
+
+    footer {
+        margin-top: auto;
+        background: rgba(0, 0, 0, 0.3);
+        color: #fff;
+        text-align: center;
+        padding: 15px;
+        backdrop-filter: blur(10px);
+        font-size: 0.9rem;
+    }
+
+    /* Animation */
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+        section {
+            width: 90%;
+            padding: 20px;
+        }
+
+        .buttonGroup {
+            gap: 1rem;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>From</h1>
+</header>
+
+<section>
+    <h2>About</h2>
+    <p>
+       We are a team passionate about building simple and effective web solutions. This page tells you more about who we are and what we do.
+    </p>
+</section>
+
+<div class="buttonGroup">
+    <a href="/contact"><button>Contact Us</button></a>
+    <a href="/about"><button>About Project</button></a>
+    <a href="/form"><button>Form Registration</button></a>
+</div>
+<footer>
+    <p>&copy; 2026 Form Registration. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
